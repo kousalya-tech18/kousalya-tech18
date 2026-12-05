@@ -1,6 +1,3 @@
-# 💫 About Me:
-                                      Hey! this is Kousalya J<br>CSE Engineering Student . passionate about python, blockchain and learning new things.
-
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/__salya01) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/kousalya-j-017588392) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@KousalyaK0us) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@K0usalya-n6o5t) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kousalyaj38@gmail.com) 
